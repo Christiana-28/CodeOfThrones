@@ -2,7 +2,6 @@ public class Guerrer extends Entitat {
     private int resistencia;
 
     public Guerrer(String nom, int nivell, int puntsVida, int resistencia) {
-        // This is the missing piece! It must be the FIRST line.
         super(nom, nivell, puntsVida);
         this.resistencia = resistencia;
     }
