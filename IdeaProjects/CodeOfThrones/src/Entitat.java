@@ -23,8 +23,12 @@ public abstract class Entitat {
         }
     }
 
-    public String getNom() { return nom; }
+    public String getNom() {
+        return nom;
 }
 
-
+    public int getPuntsVida() {
+        return this.puntsVida;
+    }
+}
 
