@@ -1,3 +1,3 @@
 public enum Raresa {
-    COMÚ, RAR, ÉPIC, LLEGENDARI
+    COMÚ, RAR, ÉPIC, LLEGENDARI;
 }
