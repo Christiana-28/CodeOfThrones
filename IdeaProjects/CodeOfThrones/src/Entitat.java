@@ -10,7 +10,7 @@ public abstract class Entitat {
     }
     public abstract void atacar();
     public void setNivell(int n) {
-        if (n == this.nivell + 1) { // Phase 2: Logic
+        if (n == this.nivell + 1) {
             this.nivell = n;
         }
     }
